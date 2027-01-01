@@ -1,0 +1,210 @@
+{
+  "updated_at": "2027-01-01T01:31:35.706898+00:00",
+  "crash_index": 40.5,
+  "status_label": "警戒區（避險升溫）",
+  "status_color": "yellow",
+  "market_regime": "避險升溫",
+  "summary": "機構交易員目前高度關注美股連續多月的疲弱走勢、高企的房貸利率壓抑房市，以及債市收益率透露出的宏觀流動性與潛在結構性風險。",
+  "valuation": {
+    "forward_pe": 21.95,
+    "trailing_pe": 21.95,
+    "tnx_yield": 5.2,
+    "erp": -0.64,
+    "pe_score": 69.5,
+    "erp_score": 100.0,
+    "valuation_risk": 81.7
+  },
+  "sentiment_metrics": {
+    "weighted_sentiment": -0.37,
+    "t_risk": 28.2,
+    "e_risk": 0.7,
+    "c_risk": 0.0,
+    "news_risk": 13.0
+  },
+  "history": [
+    {
+      "date": "2027-01-01",
+      "score": 40.5,
+      "valuation_risk": 81.7,
+      "news_risk": 13.0
+    }
+  ],
+  "articles": [
+    {
+      "id": 1,
+      "title": "A way to generate extra income as Magnificent Seven stocks lose momentum",
+      "sentiment": -2,
+      "credibility_weight": 0.6,
+      "structural_risk": 2,
+      "tag": "機構觀點",
+      "reason": "科技巨頭動能放緩，尋求收益策略",
+      "link": "https://www.cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html",
+      "source": "CNBC Markets"
+    },
+    {
+      "id": 2,
+      "title": "Josh Brown says this 'toll booth' stock is breaking out right as 2026 wraps up",
+      "sentiment": 4,
+      "credibility_weight": 0.5,
+      "structural_risk": 1,
+      "tag": "機構觀點",
+      "reason": "點評特定個股突破行情",
+      "link": "https://www.cnbc.com/2026/12/31/josh-brown-verisign-stock-breakout.html",
+      "source": "CNBC Markets"
+    },
+    {
+      "id": 3,
+      "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
+      "sentiment": 3,
+      "credibility_weight": 0.7,
+      "structural_risk": 4,
+      "tag": "宏觀數據",
+      "reason": "地緣政治導致荷姆茲海峽運費飆升",
+      "link": "https://www.cnbc.com/2026/12/31/bwet-oil-tanker-etf-hormuz-freight-rates-2026.html",
+      "source": "CNBC Markets"
+    },
+    {
+      "id": 4,
+      "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
+      "sentiment": -4,
+      "credibility_weight": 0.8,
+      "structural_risk": 4,
+      "tag": "宏觀數據",
+      "reason": "標普500連三跌，面臨連四月收黑",
+      "link": "https://www.cnbc.com/2026/12/30/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "source": "CNBC Markets"
+    },
+    {
+      "id": 5,
+      "title": "The market is shifting away from growth stocks. Here's what to watch in 2027",
+      "sentiment": -1,
+      "credibility_weight": 0.6,
+      "structural_risk": 2,
+      "tag": "機構觀點",
+      "reason": "成長股轉向價值股的風格切換",
+      "link": "https://www.cnbc.com/2026/12/30/the-market-is-shifting-away-from-growth-stocks-heres-what-to-watch-in-2027.html",
+      "source": "CNBC Markets"
+    },
+    {
+      "id": 6,
+      "title": "Bank of America's Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026",
+      "sentiment": 5,
+      "credibility_weight": 0.9,
+      "structural_risk": 1,
+      "tag": "機構觀點",
+      "reason": "美銀策略師精準預測標普年終點位",
+      "link": "https://www.cnbc.com/2026/12/30/savita-subramanian-bank-of-america-sp-500-2026-forecast.html",
+      "source": "CNBC Markets"
+    },
+    {
+      "id": 7,
+      "title": "I'm buying Ferrari stock for a competitive edge few companies can match",
+      "sentiment": 5,
+      "credibility_weight": 0.5,
+      "structural_risk": 1,
+      "tag": "機構觀點",
+      "reason": "投資人看好法拉利長期競爭優勢",
+      "link": "https://www.cnbc.com/2026/12/29/sarat-sethi-buying-ferrari-stock-for-a-competitive-edge-few-companies-can-match.html",
+      "source": "CNBC Markets"
+    },
+    {
+      "id": 8,
+      "title": "Cash, paper and landline phones. These stocks win as cyber risks mount in 2027",
+      "sentiment": 2,
+      "credibility_weight": 0.4,
+      "structural_risk": 3,
+      "tag": "機構觀點",
+      "reason": "資安風險推升傳統交易需求",
+      "link": "https://www.cnbc.com/2026/12/29/cash-paper-and-landline-phones-these-stocks-win-as-cyber-risks-mount-in-2027-.html",
+      "source": "CNBC Markets"
+    },
+    {
+      "id": 9,
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "sentiment": -3,
+      "credibility_weight": 0.4,
+      "structural_risk": 2,
+      "tag": "散戶情緒",
+      "reason": "退休族群對養老金儲備感到憂慮",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "id": 10,
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "sentiment": 0,
+      "credibility_weight": 0.3,
+      "structural_risk": 1,
+      "tag": "散戶情緒",
+      "reason": "個人理財專欄熱門話題回顧",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "id": 11,
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "sentiment": -1,
+      "credibility_weight": 0.3,
+      "structural_risk": 1,
+      "tag": "散戶情緒",
+      "reason": "對高齡投資高回報目標的質疑",
+      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "id": 12,
+      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question",
+      "sentiment": 0,
+      "credibility_weight": 0.3,
+      "structural_risk": 1,
+      "tag": "散戶情緒",
+      "reason": "個人財富與房產配置討論",
+      "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "id": 13,
+      "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities",
+      "sentiment": -2,
+      "credibility_weight": 0.4,
+      "structural_risk": 2,
+      "tag": "散戶情緒",
+      "reason": "社會安全福利與醫療保險隱憂",
+      "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "id": 14,
+      "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+      "sentiment": 2,
+      "credibility_weight": 0.7,
+      "structural_risk": 2,
+      "tag": "機構觀點",
+      "reason": "輝達面臨競爭與國安審查後盼反彈",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "id": 15,
+      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+      "sentiment": -5,
+      "credibility_weight": 0.8,
+      "structural_risk": 5,
+      "tag": "宏觀數據",
+      "reason": "房貸利率持續居高不下壓抑房市",
+      "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "id": 16,
+      "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+      "sentiment": -6,
+      "credibility_weight": 0.9,
+      "structural_risk": 7,
+      "tag": "宏觀數據",
+      "reason": "債市釋放高利率警訊，暗示經濟將承受壓力",
+      "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    }
+  ]
+}
