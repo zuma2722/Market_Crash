@@ -134,7 +134,7 @@ def analyze_news_with_gemini(articles: list[dict]) -> dict:
     )
 
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=f"以下是最新美股財經新聞，請依規則評分：\n\n{news_text}",
         config=types.GenerateContentConfig(
             system_instruction=SYSTEM_PROMPT,
