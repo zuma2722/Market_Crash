@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01T21:58:40.122621+00:00",
-  "crash_index": 40.4,
+  "updated_at": "2027-01-02T04:59:14.155630+00:00",
+  "crash_index": 41.1,
   "status_label": "警戒區（估值偏熱）",
   "status_color": "yellow",
   "market_regime": "避險升溫",
-  "summary": "市場聚焦美股連續下跌與風格切換、地緣政治推升海運成本，以及機構對宏觀走勢與AI安全性的審慎評估。",
+  "summary": "美股面臨連續第四個月下跌壓力，中東地緣政治衝突升級推升油價與航運成本，加上成長股動能減弱與市場風格切換，機構對流動性與總體經濟風險保持高度警戒。",
   "valuation": {
     "forward_pe": 21.95,
     "trailing_pe": 21.95,
@@ -15,11 +15,11 @@
     "valuation_risk": 81.7
   },
   "sentiment_metrics": {
-    "weighted_sentiment": 0.75,
-    "t_risk": 26.7,
-    "e_risk": 2.0,
+    "weighted_sentiment": 0.28,
+    "t_risk": 31.1,
+    "e_risk": 0.5,
     "c_risk": 0.0,
-    "news_risk": 12.8
+    "news_risk": 14.1
   },
   "history": [
     {
@@ -27,100 +27,117 @@
       "score": 40.4,
       "valuation_risk": 81.7,
       "news_risk": 12.8
+    },
+    {
+      "date": "2027-01-02",
+      "score": 41.1,
+      "valuation_risk": 81.7,
+      "news_risk": 14.1
     }
   ],
   "articles": [
     {
       "id": 1,
-      "title": "(CNBC Markets) Gold had a terrible year in 2026. What the Street expects in 2027",
+      "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
       "sentiment": -2,
       "credibility_weight": 0.7,
       "structural_risk": 2,
       "tag": "機構觀點",
-      "reason": "分析師探討貴金屬未來走勢與壓力",
+      "reason": "華爾街對貴金屬未來走勢進行理性預期",
       "link": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
       "source": "CNBC Markets"
     },
     {
       "id": 2,
-      "title": "(CNBC Markets) A way to generate extra income as Magnificent Seven stocks lose momentum",
+      "title": "A way to generate extra income as Magnificent Seven stocks lose momentum",
       "sentiment": -1,
       "credibility_weight": 0.6,
       "structural_risk": 3,
       "tag": "機構觀點",
-      "reason": "科技巨頭動能放緩，尋求替代收益",
+      "reason": "科技七雄動能減弱，衍生性收入策略",
       "link": "https://www.cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html",
       "source": "CNBC Markets"
     },
     {
       "id": 3,
-      "title": "(CNBC Markets) Josh Brown says this 'toll booth' stock is breaking out right as 2026 wraps up",
-      "sentiment": 4,
-      "credibility_weight": 0.6,
+      "title": "Josh Brown says this 'toll booth' stock is breaking out right as 2026 wraps up",
+      "sentiment": 3,
+      "credibility_weight": 0.7,
       "structural_risk": 1,
       "tag": "機構觀點",
-      "reason": "專家點評特定防禦型股票突破",
+      "reason": "知名投資人分析特定個股技術性突破",
       "link": "https://www.cnbc.com/2026/12/31/josh-brown-verisign-stock-breakout.html",
       "source": "CNBC Markets"
     },
     {
       "id": 4,
-      "title": "(CNBC Markets) Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
-      "sentiment": 5,
-      "credibility_weight": 0.8,
+      "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
+      "sentiment": 6,
+      "credibility_weight": 0.9,
       "structural_risk": 6,
       "tag": "宏觀數據",
-      "reason": "地緣衝突推升運費，反映供應鏈風險",
+      "reason": "荷姆茲海峽衝突致運費暴漲，地緣風險升溫",
       "link": "https://www.cnbc.com/2026/12/31/bwet-oil-tanker-etf-hormuz-freight-rates-2026.html",
       "source": "CNBC Markets"
     },
     {
       "id": 5,
-      "title": "(CNBC Markets) Thursday's big stock stories: What’s likely to move the market in the next trading session",
-      "sentiment": -5,
+      "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
+      "sentiment": -4,
       "credibility_weight": 0.9,
       "structural_risk": 5,
       "tag": "宏觀數據",
-      "reason": "標普連跌四個月，市場下行壓力增加",
+      "reason": "標普五百連三跌，朝連續四個月下跌邁進",
       "link": "https://www.cnbc.com/2026/12/30/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
       "source": "CNBC Markets"
     },
     {
       "id": 6,
-      "title": "(CNBC Markets) The market is shifting away from growth stocks. Here's what to watch in 2027",
+      "title": "The market is shifting away from growth stocks. Here's what to watch in 2027",
       "sentiment": -2,
-      "credibility_weight": 0.7,
-      "structural_risk": 3,
+      "credibility_weight": 0.8,
+      "structural_risk": 4,
       "tag": "機構觀點",
-      "reason": "市場風格從成長股轉向價值股",
+      "reason": "市場風格從成長股轉向價值股之趨勢",
       "link": "https://www.cnbc.com/2026/12/30/the-market-is-shifting-away-from-growth-stocks-heres-what-to-watch-in-2027.html",
       "source": "CNBC Markets"
     },
     {
       "id": 7,
-      "title": "(CNBC Markets) Bank of America's Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026",
-      "sentiment": 6,
+      "title": "Bank of America's Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026",
+      "sentiment": 5,
       "credibility_weight": 0.9,
       "structural_risk": 2,
       "tag": "機構觀點",
-      "reason": "美銀策略師準確預測標普點位",
+      "reason": "美銀策略師準確預測年底美股收盤點位",
       "link": "https://www.cnbc.com/2026/12/30/savita-subramanian-bank-of-america-sp-500-2026-forecast.html",
       "source": "CNBC Markets"
     },
     {
       "id": 8,
-      "title": "(CNBC Markets) I'm buying Ferrari stock for a competitive edge few companies can match",
-      "sentiment": 5,
-      "credibility_weight": 0.5,
+      "title": "I'm buying Ferrari stock for a competitive edge few companies can match",
+      "sentiment": 3,
+      "credibility_weight": 0.6,
       "structural_risk": 1,
       "tag": "機構觀點",
-      "reason": "投資人看好頂級奢侈車廠護城河",
+      "reason": "投資人看好奢侈車企長期競爭優勢",
       "link": "https://www.cnbc.com/2026/12/29/sarat-sethi-buying-ferrari-stock-for-a-competitive-edge-few-companies-can-match.html",
       "source": "CNBC Markets"
     },
     {
       "id": 9,
-      "title": "(MarketWatch) My husband has two kids. Should they get a share of his $650,000 401(k)?",
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "sentiment": -5,
+      "credibility_weight": 0.9,
+      "structural_risk": 7,
+      "tag": "宏觀數據",
+      "reason": "美以對伊朗打擊引發地緣政治系統性風險",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "id": 10,
+      "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
       "sentiment": 0,
       "credibility_weight": 0.2,
       "structural_risk": 0,
@@ -130,80 +147,69 @@
       "source": "MarketWatch"
     },
     {
-      "id": 10,
-      "title": "(MarketWatch) 6 stocks that look attractive because they are beaten down by tax-loss selling",
-      "sentiment": 3,
+      "id": 11,
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "sentiment": 2,
       "credibility_weight": 0.6,
       "structural_risk": 2,
       "tag": "機構觀點",
-      "reason": "利用年底稅損拋售尋找折價優質股",
+      "reason": "稅損賣壓過後尋找優質股折扣機會",
       "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
       "source": "MarketWatch"
     },
     {
-      "id": 11,
-      "title": "(MarketWatch) ‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-      "sentiment": 0,
-      "credibility_weight": 0.2,
-      "structural_risk": 0,
-      "tag": "散戶情緒",
-      "reason": "家庭遺產糾紛與個人情感訴求",
-      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-      "source": "MarketWatch"
-    },
-    {
       "id": 12,
-      "title": "(MarketWatch) ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "sentiment": -4,
-      "credibility_weight": 0.7,
-      "structural_risk": 5,
-      "tag": "宏觀數據",
-      "reason": "國安局警告AI安全漏洞與金融威脅",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch"
-    },
-    {
-      "id": 13,
-      "title": "(MarketWatch) ‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
-      "sentiment": 0,
-      "credibility_weight": 0.2,
-      "structural_risk": 0,
-      "tag": "散戶情緒",
-      "reason": "個人繼承與房貸償還規劃",
-      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-      "source": "MarketWatch"
-    },
-    {
-      "id": 14,
-      "title": "(MarketWatch) Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-      "sentiment": 2,
-      "credibility_weight": 0.4,
-      "structural_risk": 0,
-      "tag": "機構觀點",
-      "reason": "借鏡巴菲特長期價值投資哲學",
-      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-      "source": "MarketWatch"
-    },
-    {
-      "id": 15,
-      "title": "(MarketWatch) The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "sentiment": 0,
-      "credibility_weight": 0.2,
-      "structural_risk": 0,
-      "tag": "散戶情緒",
-      "reason": "熱門讀者理財信件回顧",
-      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "source": "MarketWatch"
-    },
-    {
-      "id": 16,
-      "title": "(MarketWatch) My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
       "sentiment": 0,
       "credibility_weight": 0.1,
       "structural_risk": 0,
       "tag": "散戶情緒",
-      "reason": "個人社交與理財觀念衝突",
-      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "reason": "家庭遺產糾紛與情感訴苦專欄",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "id": 13,
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "sentiment": -3,
+      "credibility_weight": 0.5,
+      "structural_risk": 4,
+      "tag": "機構觀點",
+      "reason": "NSA警告AI安全性與資安潛在威脅",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "id": 14,
+      "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+      "sentiment": 0,
+      "credibility_weight": 0.3,
+      "structural_risk": 0,
+      "tag": "散戶情緒",
+      "reason": "個人遺產繼承與房貸償還規劃",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "id": 15,
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "sentiment": 2,
+      "credibility_weight": 0.4,
+      "structural_risk": 0,
+      "tag": "機構觀點",
+      "reason": "巴菲特價值投資長期理財觀點回顧",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "id": 16,
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "sentiment": 0,
+      "credibility_weight": 0.2,
+      "structural_risk": 0,
+      "tag": "散戶情緒",
+      "reason": "年度熱門讀者來信回顧與社會現象",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
       "source": "MarketWatch"
     }
   ]
